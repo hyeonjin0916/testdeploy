@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>이현진 | 사회복지사 포트폴리오</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            orange: '#ff4d29', // Reference image point color (Warm Coral-Red)
+                            dark: '#0c0c0e',   // Deep black from the reference design
+                            lightBg: '#faf9f6', // Premium warm off-white background
+                            border: '#e4e2dd', // Soft border to match sand-offwhite
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Pretendard', '-apple-system', 'BlinkMacSystemFont', 'system-ui', 'Roboto', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome Icons for Visual Details -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Pretendard Webfont for Premium Korean Typography -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+    <style>
+        body {
+            font-family: "Pretendard", sans-serif;
+            background-color: #faf9f6;
+            color: #0c0c0e;
+            letter-spacing: -0.03em;
+        }
+        /* Style adjustments to match "20262026062362943570983254.jpg" styling */
+        .editorial-title {
+            letter-spacing: -0.05em;
+            line-height: 1.1;
+        }
+        /* Custom scrollbar matching modern minimal design */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #faf9f6;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #0c0c0e;
+            border-radius: 0px;
+        }
+    </style>
+</head>
+<body class="antialiased overflow-x-hidden">
+
+    <!-- Fixed Premium Navigation Header -->
+    <header class="fixed top-0 left-0 right-0 bg-[#faf9f6]/90 backdrop-blur-md border-b border-brand-border/60 z-40 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2">
+                <span class="text-lg font-black tracking-tighter text-brand-dark">hyunjin<span class="text-brand-orange">.</span></span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-10">
+                <a href="#about" class="text-xs font-bold uppercase tracking-widest text-brand-dark/60 hover:text-brand-dark transition">소개</a>
+                <a href="#skills" class="text-xs font-bold uppercase tracking-widest text-brand-dark/60 hover:text-brand-dark transition">기술 스택</a>
+                <a href="#projects" class="text-xs font-bold uppercase tracking-widest text-brand-dark/60 hover:text-brand-dark transition">프로젝트</a>
+                <a href="#gallery" class="text-xs font-bold uppercase tracking-widest text-brand-dark/60 hover:text-brand-dark transition">제작 성과물</a>
+                <a href="#experience" class="text-xs font-bold uppercase tracking-widest text-brand-dark/60 hover:text-brand-dark transition">경력 요약</a>
+            </nav>
+
+            <!-- Mobile Navigation Toggle -->
+            <button id="menu-btn" class="md:hidden p-2 text-brand-dark hover:text-brand-orange transition focus:outline-none" aria-label="메뉴 열기">
+                <i class="fa-solid fa-bars text-xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#faf9f6] border-b border-brand-border px-6 py-6 space-y-4">
+            <a href="#about" class="block text-sm font-bold tracking-tight text-brand-dark py-1">소개</a>
+            <a href="#skills" class="block text-sm font-bold tracking-tight text-brand-dark py-1">기술 스택</a>
+            <a href="#projects" class="block text-sm font-bold tracking-tight text-brand-dark py-1">프로젝트</a>
+            <a href="#gallery" class="block text-sm font-bold tracking-tight text-brand-dark py-1">제작 성과물</a>
+            <a href="#experience" class="block text-sm font-bold tracking-tight text-brand-dark py-1">경력 요약</a>
+        </div>
+    </header>
+
+    <!-- Hero / About Section -->
+    <section id="about" class="pt-40 pb-28 md:pt-48 md:pb-36 bg-[#faf9f6]">
+        <div class="max-w-6xl mx-auto px-6">
+            <!-- Large Typography Title exactly matching the reference style "we are working towards what's next." -->
+            <div class="space-y-6 text-left max-w-4xl">
+                <h1 class="text-5xl sm:text-6xl md:text-8xl font-black tracking-tighter text-brand-dark leading-none">
+                    we are working<br/>
+                    towards<br/>
+                    what's next<span class="text-brand-orange">.</span>
+                </h1>
+                
+                <!-- Minimalist Line Art SVG Network Globe to replace previous generic profile image and match "20262026062362943570983254.jpg" top sphere -->
+                <div class="py-12 flex justify-center md:justify-start">
+                    <div class="relative w-48 h-48 md:w-56 md:h-56 animate-[spin_40s_linear_infinite]">
+                        <svg viewBox="0 0 100 100" class="w-full h-full text-brand-dark/20 opacity-80" stroke="currentColor" fill="none" stroke-width="0.3">
+                            <circle cx="50" cy="50" r="45" stroke-dasharray="1 1" />
+                            <circle cx="50" cy="50" r="35" stroke-dasharray="2 1" />
+                            <circle cx="50" cy="50" r="20" />
+                            <line x1="50" y1="5" x2="50" y2="95" stroke-dasharray="1 2"/>
+                            <line x1="5" y1="50" x2="95" y2="50" stroke-dasharray="1 2"/>
+                            <line x1="18" y1="18" x2="82" y2="82" stroke-width="0.1"/>
+                            <line x1="82" y1="18" x2="18" y2="82" stroke-width="0.1"/>
+                            <!-- Connected nodes representing human connection networks -->
+                            <circle cx="50" cy="15" r="1.5" fill="currentColor"/>
+                            <circle cx="85" cy="50" r="1.5" fill="currentColor"/>
+                            <circle cx="15" cy="50" r="1.5" fill="currentColor"/>
+                            <circle cx="30" cy="30" r="1.2" fill="currentColor"/>
+                            <circle cx="70" cy="70" r="1.2" fill="currentColor"/>
+                        </svg>
+                        <!-- Center Core Point -->
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="w-2.5 h-2.5 bg-brand-orange rounded-full"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Editorial Warm Introduction -->
+                <div class="max-w-2xl pt-4 space-y-6 text-brand-dark">
+                    <p class="text-lg md:text-xl font-medium leading-relaxed tracking-tight text-brand-dark">
+                        이현진은 브랜드의 방향을 같이 찾고, 웹으로 완성하는 스튜디오처럼 
+                        <span class="font-bold border-b-2 border-brand-orange/40">클라이언트의 잠재력을 직접 찾아내고 복지 실무로 구현</span>합니다. 
+                        기획부터 행정, 미디어를 통한 소통까지, 처음부터 끝까지<span class="text-brand-orange font-bold">|</span>
+                    </p>
+                    <p class="text-sm md:text-base text-brand-dark/60 leading-relaxed max-w-xl">
+                        수작업 중심의 사회복지 소식을 트렌디한 카드뉴스와 영상 등 디지털 미디어로 재구성하며, 
+                        강점 관점 사정을 기반으로 한 밀착형 사례 관리로 지역 공동체의 새로운 표준을 제시하고 있습니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section (Mapped directly to reference process index layout: 01 Consultation / 02 Reference style) -->
+    <section id="skills" class="py-28 bg-[#faf9f6] border-t border-brand-border">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+                <!-- Left Title Column -->
+                <div class="lg:col-span-4 lg:sticky lg:top-28 h-fit space-y-4">
+                    <span class="text-xs font-bold tracking-widest text-brand-orange uppercase">process</span>
+                    <h2 class="text-3xl md:text-4xl font-black tracking-tighter text-brand-dark leading-tight">
+                        복잡하지 않아요.<br/>
+                        단계마다 같이 확인하고,<br/>
+                        방향을 맞춰가며 완성합니다<span class="text-brand-orange">.</span>
+                    </h2>
+                </div>
+
+                <!-- Right Accordion-Style Index List (Mirrors the look and feel of 01 Consultation, 02 Reference...) -->
+                <div class="lg:col-span-8 divide-y divide-brand-border">
+                    <!-- Skill Item 01 -->
+                    <div class="py-8 first:pt-0 space-y-3">
+                        <span class="text-xs font-bold text-brand-orange uppercase tracking-wider">01</span>
+                        <h3 class="text-2xl font-black tracking-tight text-brand-dark">사회복지 전문 실무</h3>
+                        <p class="text-sm text-brand-dark/60 leading-relaxed max-w-xl">
+                            보장 범위 검토부터 지역 자원 네트워킹까지 밀도 높은 공공·민간 통합 맞춤형 서비스를 실무적으로 기획하고 정합성을 검증합니다.
+                        </p>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="px-3 py-1 bg-brand-dark text-[#faf9f6] text-[10px] font-bold uppercase tracking-wider">사각지대 발굴</span>
+                            <span class="px-3 py-1 border border-brand-border text-brand-dark/70 text-[10px] font-bold uppercase tracking-wider">정부 지원 예산 조율</span>
+                            <span class="px-3 py-1 border border-brand-border text-brand-dark/70 text-[10px] font-bold uppercase tracking-wider">주민조직 네트워크</span>
+                        </div>
+                    </div>
+
+                    <!-- Skill Item 02 -->
+                    <div class="py-8 space-y-3">
+                        <span class="text-xs font-bold text-brand-orange uppercase tracking-wider">02</span>
+                        <h3 class="text-2xl font-black tracking-tight text-brand-dark">행정 및 오피스 도구 활용</h3>
+                        <p class="text-sm text-brand-dark/60 leading-relaxed max-w-xl">
+                            행정 전산화 시스템을 유연하게 활용하고 디지털 서류 정밀도를 극대화하여, 실제 현장 케어에 직결되는 시간을 정량적으로 확보합니다.
+                        </p>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="px-3 py-1 bg-brand-dark text-[#faf9f6] text-[10px] font-bold uppercase tracking-wider">시설정보시스템 (WfMS)</span>
+                            <span class="px-3 py-1 border border-brand-border text-brand-dark/70 text-[10px] font-bold uppercase tracking-wider">Excel 데이터 통계</span>
+                            <span class="px-3 py-1 border border-brand-border text-brand-dark/70 text-[10px] font-bold uppercase tracking-wider">Notion 및 협업 툴</span>
+                        </div>
+                    </div>
+
+                    <!-- Skill Item 03 -->
+                    <div class="py-8 space-y-3">
+                        <span class="text-xs font-bold text-brand-orange uppercase tracking-wider">03</span>
+                        <h3 class="text-2xl font-black tracking-tight text-brand-dark">강점 관점 클라이언트 상담 기법</h3>
+                        <p class="text-sm text-brand-dark/60 leading-relaxed max-w-xl">
+                            한계나 결핍에만 집중하지 않고 대상자의 잠재 회복탄력성과 강점을 발굴해 스스로 자립할 수 있도록 돕는 상담 철학을 바탕에 둡니다.
+                        </p>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="px-3 py-1 bg-brand-dark text-[#faf9f6] text-[10px] font-bold uppercase tracking-wider">해결중심 단기 상담</span>
+                            <span class="px-3 py-1 border border-brand-border text-brand-dark/70 text-[10px] font-bold uppercase tracking-wider">가계도 및 생태도 분석</span>
+                            <span class="px-3 py-1 border border-brand-border text-brand-dark/70 text-[10px] font-bold uppercase tracking-wider">클라이언트 옹호주의</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section (High-Contrast Segment inspired by the dark bottom block "Brand Direction" from reference image) -->
+    <section id="projects" class="py-28 bg-[#ffffff] border-t border-brand-border">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="max-w-2xl mb-16 space-y-2">
+                <span class="text-xs font-bold tracking-widest text-brand-orange uppercase">featured project</span>
+                <h2 class="text-3xl md:text-4xl font-black tracking-tighter text-brand-dark">
+                    브랜드 설계부터 웹 완성까지<br/>
+                    세 가지를 하나의 흐름으로 지금 필요로 하는 것부터 시작해요<span class="text-brand-orange">.</span>
+                </h2>
+            </div>
+
+            <!-- Dynamic Horizontal Lists (Alternating High-contrast dark and light styled layout like the "Brand Direction" accordion items) -->
+            <div class="space-y-6">
+                <!-- Project 1 (Representing the Black Active Container from Reference Image) -->
+                <div class="bg-[#0c0c0e] text-[#faf9f6] p-8 md:p-12 transition-all duration-300 border border-[#0c0c0e]">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
+                        <div class="lg:col-span-4 space-y-3">
+                            <span class="text-[10px] font-black uppercase tracking-widest text-brand-orange">silver supporters</span>
+                            <h3 class="text-2xl md:text-3xl font-bold tracking-tight">영상 편집 어플 실버 서포터즈</h3>
+                            <p class="text-xs text-brand-border/60">기간: 24.03 ~ 24.08 (6개월) | 해피미디어 x 실버복지재단</p>
+                        </div>
+                        <div class="lg:col-span-8 flex flex-col justify-between space-y-6">
+                            <div>
+                                <h4 class="text-xs font-black uppercase tracking-widest text-brand-orange mb-2">핵심 실무</h4>
+                                <p class="text-sm text-brand-border/80 leading-relaxed mb-4">
+                                    스마트폰 활용에 어려움을 겪는 60대 이상 참여자를 대상으로 모바일 영상 제작 교안(VLLO 기반)을 자체 개발하고 실무 코칭을 이끌어 크리에이터로 육성하였습니다.
+                                </p>
+                            </div>
+                            <div class="border-t border-brand-border/20 pt-4">
+                                <h4 class="text-xs font-black uppercase tracking-widest text-brand-orange mb-2">정량적 성과</h4>
+                                <ul class="text-sm font-semibold text-[#faf9f6] space-y-1 list-disc pl-4">
+                                    <li>중도 포기 없이 어르신 참여자 12명 전원 수료 및 브이로그 완성</li>
+                                    <li>제작 영상 유튜브 도달 누적 조회수 12,000회 돌파</li>
+                                    <li>액티브 시니어 디지털 우수 우호 지원 사업 수여</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 (Representing Light Inactive Container from Reference Image) -->
+                <div class="bg-[#faf9f6] text-brand-dark p-8 md:p-12 transition-all duration-300 border border-brand-border">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
+                        <div class="lg:col-span-4 space-y-3">
+                            <span class="text-[10px] font-black uppercase tracking-widest text-brand-orange">volunteer program</span>
+                            <h3 class="text-2xl md:text-3xl font-bold tracking-tight">늘푸른 대학생 봉사단 기획</h3>
+                            <p class="text-xs text-brand-dark/40">기간: 23.03 ~ 23.12 (10개월) | 푸른하늘 지역아동센터</p>
+                        </div>
+                        <div class="lg:col-span-8 flex flex-col justify-between space-y-6">
+                            <div>
+                                <h4 class="text-xs font-black uppercase tracking-widest text-brand-orange mb-2">핵심 실무</h4>
+                                <p class="text-sm text-brand-dark/70 leading-relaxed mb-4">
+                                    이탈률이 높은 자원봉사자 구조 개선을 위해 대학생 멘토와 센터 정서 지원 시스템을 개편하고, 융합 캠핑 프로그램 및 윤리 가이드라인을 기획·모니터링했습니다.
+                                </p>
+                            </div>
+                            <div class="border-t border-brand-border pt-4">
+                                <h4 class="text-xs font-black uppercase tracking-widest text-brand-orange mb-2">정량적 성과</h4>
+                                <ul class="text-sm font-semibold text-brand-dark space-y-1 list-disc pl-4">
+                                    <li>학기 이탈 봉사자 0% 기록 및 학습 지지 안전성 대폭 강화</li>
+                                    <li>참여 아동 정서 케어 및 교육 성취 만족도 전년 대비 35% 향상</li>
+                                    <li>센터 우호 지원팀 대상 기관장 우수 봉사 표창 수여</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 (Representing Light Inactive Container 2) -->
+                <div class="bg-[#faf9f6] text-brand-dark p-8 md:p-12 transition-all duration-300 border border-brand-border">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
+                        <div class="lg:col-span-4 space-y-3">
+                            <span class="text-[10px] font-black uppercase tracking-widest text-brand-orange">practicum program</span>
+                            <h3 class="text-2xl md:text-3xl font-bold tracking-tight">종합사회복지관 현장 실무 실습</h3>
+                            <p class="text-xs text-brand-dark/40">기간: 22.07 ~ 22.08 (160시간) | 늘사랑 종합사회복지관</p>
+                        </div>
+                        <div class="lg:col-span-8 flex flex-col justify-between space-y-6">
+                            <div>
+                                <h4 class="text-xs font-black uppercase tracking-widest text-brand-orange mb-2">핵심 실무</h4>
+                                <p class="text-sm text-brand-dark/70 leading-relaxed mb-4">
+                                    밀착형 사례가정 실사를 수행해 서비스 가계를 설계하고, 지역 주민의 연간 복지 욕구를 통계적으로 변환하여 맞춤 정서 안정 프로그램을 기획했습니다.
+                                </p>
+                            </div>
+                            <div class="border-t border-brand-border pt-4">
+                                <h4 class="text-xs font-black uppercase tracking-widest text-brand-orange mb-2">정량적 성과</h4>
+                                <ul class="text-sm font-semibold text-brand-dark space-y-1 list-disc pl-4">
+                                    <li>모의 프로포절 제안 경진대회 하계 실습생 8명 중 종합 1위 달성</li>
+                                    <li>정교한 욕구 진단 및 설문 가공 능력으로 실무 완성도 검증</li>
+                                    <li>현장 실습 전 과정 평가 종합 A등급 획득</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media & Creative Works Gallery Section (Aesthetically matches Featured Work row) -->
+    <section id="gallery" class="py-28 bg-[#faf9f6] border-t border-brand-border">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
+                <div class="space-y-2">
+                    <span class="text-xs font-bold tracking-widest text-brand-orange uppercase">portfolio archive</span>
+                    <h2 class="text-3xl md:text-4xl font-black tracking-tighter text-brand-dark">제작 성과물 (미디어)<span class="text-brand-orange">.</span></h2>
+                </div>
+                
+                <!-- Simple Line/Filter Selection matching reference aesthetic -->
+                <div class="flex flex-wrap gap-2 text-xs font-bold tracking-tight border-b border-brand-border pb-1">
+                    <button onclick="filterGallery('all')" class="gallery-filter-btn text-brand-orange pb-2 border-b-2 border-brand-orange px-2 transition-all">전체</button>
+                    <button onclick="filterGallery('video')" class="gallery-filter-btn text-brand-dark/40 hover:text-brand-dark pb-2 px-2 transition-all">영상물</button>
+                    <button onclick="filterGallery('poster')" class="gallery-filter-btn text-brand-dark/40 hover:text-brand-dark pb-2 px-2 transition-all">홍보 포스터</button>
+                    <button onclick="filterGallery('card')" class="gallery-filter-btn text-brand-dark/40 hover:text-brand-dark pb-2 px-2 transition-all">카드뉴스</button>
+                </div>
+            </div>
+
+            <!-- Gallery Grid with clean thin borders & high-contrast branding details -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="gallery-grid">
+                
+                <!-- Item 1: Video -->
+                <div class="gallery-item video space-y-4 group cursor-pointer" onclick="openMediaModal('video', '어르신 스마트 크리에이터 아카데미 현장 스케치', 'CapCut & VLLO를 이용해 어르신들이 모바일 크리에이터로 나아가는 열정적인 발돋움을 세련된 감성 다큐멘터리 형식으로 편집 및 촬영한 아카이브 영상물입니다. 홍보물 배포 이후 도합 3,500회 누적 성과를 이뤘습니다.', 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800&auto=format&fit=crop')">
+                    <div class="relative aspect-video bg-[#0c0c0e] overflow-hidden border border-brand-border">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800&auto=format&fit=crop" alt="실버 아카데미 현장스케치" class="w-full h-full object-cover grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500">
+                        <span class="absolute top-4 left-4 bg-[#ff4d29] text-white text-[9px] font-black tracking-widest px-2.5 py-1 uppercase">video</span>
+                    </div>
+                    <div class="space-y-1">
+                        <h4 class="text-lg font-black tracking-tight text-brand-dark">어르신 스마트 크리에이터 과정 스케치</h4>
+                        <p class="text-xs text-brand-dark/40 font-bold uppercase tracking-wide">2024.07 | capcut & vllo</p>
+                    </div>
+                </div>
+
+                <!-- Item 2: Video -->
+                <div class="gallery-item video space-y-4 group cursor-pointer" onclick="openMediaModal('video', '장애인 인식 개선 캠페인 60초 숏폼', '비장애인의 오해와 올바른 언어적 가치 기준을 한 번에 확인하고 실천하도록 기획한 세로형 모션 인포그래픽 숏폼 콘텐츠입니다.', 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=800&auto=format&fit=crop')">
+                    <div class="relative aspect-video bg-[#0c0c0e] overflow-hidden border border-brand-border">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=800&auto=format&fit=crop" alt="장애 인식 개선 60초 숏폼" class="w-full h-full object-cover grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500">
+                        <span class="absolute top-4 left-4 bg-[#ff4d29] text-white text-[9px] font-black tracking-widest px-2.5 py-1 uppercase">video</span>
+                    </div>
+                    <div class="space-y-1">
+                        <h4 class="text-lg font-black tracking-tight text-brand-dark">장애인식 개선 60초 숏폼 캠페인</h4>
+                        <p class="text-xs text-brand-dark/40 font-bold uppercase tracking-wide">2024.05 | premiere pro</p>
+                    </div>
+                </div>
+
+                <!-- Item 3: Poster -->
+                <div class="gallery-item poster space-y-4 group cursor-pointer" onclick="openMediaModal('poster', '대학생 연합 늘푸른봉사단 단원모집 포스터', '젊고 다이나믹한 서포터즈 성격을 보이고자 트렌디한 타이포그래피와 레이아웃 질감으로 구조화한 모집 포스터로, 전년 대비 2.5:1 접수 성과를 보였습니다.', 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=800&auto=format&fit=crop')">
+                    <div class="relative aspect-video bg-[#0c0c0e] overflow-hidden border border-brand-border">
+                        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=800&auto=format&fit=crop" alt="늘푸른봉사단 포스터" class="w-full h-full object-cover grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500">
+                        <span class="absolute top-4 left-4 bg-[#0c0c0e] text-[#faf9f6] text-[9px] font-black tracking-widest px-2.5 py-1 uppercase">poster</span>
+                    </div>
+                    <div class="space-y-1">
+                        <h4 class="text-lg font-black tracking-tight text-brand-dark">대학생 연합 봉사단 모집 홍보 포스터</h4>
+                        <p class="text-xs text-brand-dark/40 font-bold uppercase tracking-wide">2023.03 | illustrator</p>
+                    </div>
+                </div>
+
+                <!-- Item 4: Poster -->
+                <div class="gallery-item poster space-y-4 group cursor-pointer" onclick="openMediaModal('poster', '지역아동센터 행복한 가을 음악회 포스터', '가정 친화적이고 아기자기한 색감을 유지하되, 정밀한 텍스트 배치로 정보 가독성을 일괄 높인 주민 초청 이벤트 가을 음악회 정기 홍보 안입니다.', 'https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=800&auto=format&fit=crop')">
+                    <div class="relative aspect-video bg-[#0c0c0e] overflow-hidden border border-brand-border">
+                        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=800&auto=format&fit=crop" alt="가을 음악회 포스터" class="w-full h-full object-cover grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500">
+                        <span class="absolute top-4 left-4 bg-[#0c0c0e] text-[#faf9f6] text-[9px] font-black tracking-widest px-2.5 py-1 uppercase">poster</span>
+                    </div>
+                    <div class="space-y-1">
+                        <h4 class="text-lg font-black tracking-tight text-brand-dark">지역아동센터 '행복한 가을 음악회' 포스터</h4>
+                        <p class="text-xs text-brand-dark/40 font-bold uppercase tracking-wide">2023.09 | photoshop</p>
+                    </div>
+                </div>
+
+                <!-- Item 5: Card News -->
+                <div class="gallery-item card space-y-4 group cursor-pointer" onclick="openMediaModal('card', '시니어 스마트폰 200% 활용 팁 5가지 카드뉴스', '디지털 소외 현상을 차단하기 위해 글자 크기, 보이스피싱 가이드 등의 조치법을 고대비 대형 포맷으로 깔끔하게 정돈하여 블로그 공유 수 1위를 달성했던 매뉴얼입니다.', 'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=80&w=800&auto=format&fit=crop')">
+                    <div class="relative aspect-video bg-[#0c0c0e] overflow-hidden border border-brand-border">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=80&w=800&auto=format&fit=crop" alt="시니어 스마트폰 팁 카드뉴스" class="w-full h-full object-cover grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500">
+                        <span class="absolute top-4 left-4 bg-brand-dark/40 text-white text-[9px] font-black tracking-widest px-2.5 py-1 uppercase">card news</span>
+                    </div>
+                    <div class="space-y-1">
+                        <h4 class="text-lg font-black tracking-tight text-brand-dark">어르신을 위한 모바일 활용 꿀팁 카드뉴스</h4>
+                        <p class="text-xs text-brand-dark/40 font-bold uppercase tracking-wide">2024.04 | figma</p>
+                    </div>
+                </div>
+
+                <!-- Item 6: Card News -->
+                <div class="gallery-item card space-y-4 group cursor-pointer" onclick="openMediaModal('card', '재가장애인을 위한 홈 세이프티 가이드', '동절기 사고 예방 및 조치 요령을 명확한 일러스트 픽토그램 배색과 정제된 텍스트로 풀어낸 안전사고 극복 카드뉴스입니다.', 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=800&auto=format&fit=crop')">
+                    <div class="relative aspect-video bg-[#0c0c0e] overflow-hidden border border-brand-border">
+                        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=800&auto=format&fit=crop" alt="홈 세이프티 가이드 카드뉴스" class="w-full h-full object-cover grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500">
+                        <span class="absolute top-4 left-4 bg-brand-dark/40 text-white text-[9px] font-black tracking-widest px-2.5 py-1 uppercase">card news</span>
+                    </div>
+                    <div class="space-y-1">
+                        <h4 class="text-lg font-black tracking-tight text-brand-dark">재가장애인 겨울철 홈 세이프티 안전 수칙</h4>
+                        <p class="text-xs text-brand-dark/40 font-bold uppercase tracking-wide">2025.01 | figma</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Summary Section (Clean and structured editorial timeline) -->
+    <section id="experience" class="py-28 bg-[#faf9f6] border-t border-brand-border">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="max-w-2xl mb-16 space-y-2">
+                <span class="text-xs font-bold tracking-widest text-brand-orange uppercase">history</span>
+                <h2 class="text-3xl md:text-4xl font-black tracking-tighter text-brand-dark">경력 요약<span class="text-brand-orange">.</span></h2>
+            </div>
+
+            <!-- Sleek Minimal Timeline Design -->
+            <div class="space-y-12 relative before:absolute before:left-0 before:top-2 before:bottom-2 before:w-[1px] before:bg-brand-border pl-6 md:pl-10">
+                
+                <!-- History Block 1 -->
+                <div class="relative space-y-2">
+                    <div class="absolute -left-[27px] md:-left-[43px] top-1.5 w-3 h-3 rounded-full bg-brand-orange border-2 border-[#faf9f6]"></div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-1">
+                        <h3 class="text-xl font-bold tracking-tight text-brand-dark">해피미디어 협동조합 x 실버복지재단</h3>
+                        <span class="text-xs font-black tracking-wider text-brand-dark/40 uppercase">2024.03 ~ 2024.08</span>
+                    </div>
+                    <p class="text-sm font-bold text-brand-orange">실버 영상 콘텐츠 서포터즈 팀장</p>
+                    <p class="text-sm text-brand-dark/60 leading-relaxed max-w-2xl">
+                        디지털 격차 예방 목적 소모임 미디어(VLLO) 코칭 및 교안 편찬. 어르신 개별 채널 정착 및 우수 지원 사업 조력.
+                    </p>
+                </div>
+
+                <!-- History Block 2 -->
+                <div class="relative space-y-2">
+                    <div class="absolute -left-[27px] md:-left-[43px] top-1.5 w-3 h-3 rounded-full bg-brand-dark border-2 border-[#faf9f6]"></div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-1">
+                        <h3 class="text-xl font-bold tracking-tight text-brand-dark">푸른하늘 청소년 지역아동센터</h3>
+                        <span class="text-xs font-black tracking-wider text-brand-dark/40 uppercase">2023.03 ~ 2023.12</span>
+                    </div>
+                    <p class="text-sm font-bold text-brand-dark/80">늘푸른 대학생 연합봉사단 기획 단장</p>
+                    <p class="text-sm text-brand-dark/60 leading-relaxed max-w-2xl">
+                        학습 지원 및 심리 돌봄 가이드 연간 개편. 클라우드 시트 기반 상황 추적 자동화 기입 설계.
+                    </p>
+                </div>
+
+                <!-- History Block 3 -->
+                <div class="relative space-y-2">
+                    <div class="absolute -left-[27px] md:-left-[43px] top-1.5 w-3 h-3 rounded-full bg-brand-dark border-2 border-[#faf9f6]"></div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-1">
+                        <h3 class="text-xl font-bold tracking-tight text-brand-dark">늘사랑 종합사회복지관</h3>
+                        <span class="text-xs font-black tracking-wider text-brand-dark/40 uppercase">2022.07 ~ 2022.08</span>
+                    </div>
+                    <p class="text-sm font-bold text-brand-dark/80">하계 정기 실습 사회복지사 예비 단원</p>
+                    <p class="text-sm text-brand-dark/60 leading-relaxed max-w-2xl">
+                        사례가정 현황 기록 대조 및 서비스 기획안 수립. 욕구 사정 대면 데이터 통계화 및 제안 경진대회 선정.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer in Dark Vibe matching the massive "towards." branding at bottom of reference image -->
+    <footer class="bg-[#0c0c0e] text-[#faf9f6] py-20 border-t border-[#0c0c0e]">
+        <div class="max-w-6xl mx-auto px-6 space-y-16">
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
+                <div class="space-y-4">
+                    <h3 class="text-2xl font-black tracking-tight">협업을 위한 열린 소통을 제안합니다.</h3>
+                    <p class="text-sm text-brand-border/60 max-w-md">
+                        지역공동체를 바르고 세련되게 채워가는 과정 속, 함께 세상을 온화하게 만들어 갈 복지재단 및 유관 기관의 연락을 늘 기다립니다.
+                    </p>
+                </div>
+
+                <!-- Custom Direct Contact Badges in high-contrast styling -->
+                <div class="flex flex-col sm:flex-row gap-4 justify-start md:justify-end text-xs font-bold tracking-wider">
+                    <button onclick="copyToClipboard('hyunjin_social@email.com', '이메일 주소')" class="bg-transparent border border-brand-border/20 text-[#faf9f6] hover:border-[#ff4d29] py-3.5 px-6 transition duration-300 flex items-center justify-between gap-4">
+                        <span>hyunjin_social@email.com</span>
+                        <i class="fa-regular fa-copy text-brand-border/40"></i>
+                    </button>
+                    <button onclick="copyToClipboard('010-1234-5678', '전화번호')" class="bg-transparent border border-brand-border/20 text-[#faf9f6] hover:border-[#ff4d29] py-3.5 px-6 transition duration-300 flex items-center justify-between gap-4">
+                        <span>010-1234-5678</span>
+                        <i class="fa-regular fa-copy text-brand-border/40"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Massive Watermark Branding matching reference footer typography "towards." -->
+            <div class="border-t border-brand-border/10 pt-16 flex flex-col md:flex-row justify-between items-start md:items-end gap-8">
+                <span class="text-6xl sm:text-8xl md:text-9xl font-black tracking-tighter text-brand-border/10 select-none">hyunjin.</span>
+                
+                <div class="text-[10px] sm:text-xs text-brand-border/40 space-y-1">
+                    <p>&copy; 2026 Lee Hyun-Jin. Web Design layout inspired by modern studio aesthetics.</p>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Toast Feedback Notification Element -->
+    <div id="toast" class="fixed bottom-6 right-6 bg-[#0c0c0e] text-[#faf9f6] text-xs font-black tracking-tight py-4 px-5 rounded-none border border-brand-border/20 shadow-xl flex items-center gap-3 opacity-0 transform translate-y-4 transition-all duration-300 pointer-events-none z-50">
+        <span class="w-2 h-2 bg-brand-orange rounded-full"></span>
+        <span id="toast-message">내용이 처리되었습니다.</span>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-24 right-6 bg-[#0c0c0e] text-[#faf9f6] border border-brand-border/20 w-12 h-12 flex items-center justify-center transition-all duration-300 opacity-0 pointer-events-none hover:bg-brand-orange hover:text-white z-45" aria-label="상단으로 이동">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Minimalist Media Preview Lightbox Modal -->
+    <div id="media-modal" class="fixed inset-0 bg-[#0c0c0e]/90 backdrop-blur-md z-50 flex items-center justify-center p-6 hidden transition-opacity duration-300 opacity-0" onclick="closeMediaModal()">
+        <div class="bg-[#faf9f6] max-w-3xl w-full border border-brand-border shadow-2xl transform scale-95 transition-transform duration-300 overflow-hidden" onclick="event.stopPropagation()">
+            <!-- Modal Header -->
+            <div class="px-6 py-4 border-b border-brand-border/60 flex items-center justify-between bg-[#faf9f6]">
+                <span id="modal-tag" class="px-2.5 py-1 text-[9px] font-black tracking-widest text-white bg-brand-orange uppercase">TAG</span>
+                <button onclick="closeMediaModal()" class="text-brand-dark/60 hover:text-brand-orange transition text-lg p-1">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <!-- Modal Content (Aspect ratio tailored for modern aesthetic) -->
+            <div class="bg-[#0c0c0e] aspect-[16/9] flex items-center justify-center overflow-hidden">
+                <img id="modal-img" src="" alt="성과물 원본보기" class="max-w-full max-h-full object-contain opacity-90">
+            </div>
+            <!-- Modal Body Details -->
+            <div class="p-8 space-y-4 bg-[#faf9f6]">
+                <h3 id="modal-title" class="text-2xl font-black tracking-tight text-brand-dark">성과물 제목</h3>
+                <p id="modal-desc" class="text-sm text-brand-dark/70 leading-relaxed max-w-xl">성과물에 대한 상세 서술 영역입니다.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- UI Interaction Scripts -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Back to Top Button Scroll Behavior
+        const backToTopBtn = document.getElementById('back-to-top');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTopBtn.classList.remove('opacity-0', 'pointer-events-none');
+                backToTopBtn.classList.add('opacity-100');
+            } else {
+                backToTopBtn.classList.add('opacity-0', 'pointer-events-none');
+                backToTopBtn.classList.remove('opacity-100');
+            }
+        });
+
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        function filterGallery(category) {
+            const items = document.querySelectorAll('.gallery-item');
+            const buttons = document.querySelectorAll('.gallery-filter-btn');
+            
+            buttons.forEach(btn => {
+                const text = btn.innerText;
+                const isAll = (text === '전체');
+                const isVideo = (text === '영상물') && category === 'video';
+                const isPoster = (text === '홍보 포스터') && category === 'poster';
+                const isCard = (text === '카드뉴스') && category === 'card';
+                const isBtnAllActive = isAll && category === 'all';
+
+                if (isBtnAllActive || isVideo || isPoster || isCard) {
+                    btn.className = "gallery-filter-btn text-brand-orange pb-2 border-b-2 border-brand-orange px-2 transition-all";
+                } else {
+                    btn.className = "gallery-filter-btn text-brand-dark/40 hover:text-brand-dark pb-2 px-2 transition-all";
+                }
+            });
+
+            items.forEach(item => {
+                if (category === 'all' || item.classList.contains(category)) {
+                    item.classList.remove('hidden');
+                    setTimeout(() => {
+                        item.style.opacity = '1';
+                        item.style.transform = 'scale(1)';
+                    }, 50);
+                } else {
+                    item.style.opacity = '0';
+                    item.style.transform = 'scale(0.97)';
+                    setTimeout(() => {
+                        item.classList.add('hidden');
+                    }, 150);
+                }
+            });
+        }
+
+        function openMediaModal(type, title, description, imgSrc) {
+            const modal = document.getElementById('media-modal');
+            const modalImg = document.getElementById('modal-img');
+            const modalTitle = document.getElementById('modal-title');
+            const modalDesc = document.getElementById('modal-desc');
+            const modalTag = document.getElementById('modal-tag');
+
+            if (type === 'video') {
+                modalTag.textContent = 'video';
+                modalTag.className = 'px-2.5 py-1 text-[9px] font-black tracking-widest text-white bg-brand-orange uppercase';
+            } else if (type === 'poster') {
+                modalTag.textContent = 'poster';
+                modalTag.className = 'px-2.5 py-1 text-[9px] font-black tracking-widest text-white bg-[#0c0c0e] uppercase';
+            } else if (type === 'card') {
+                modalTag.textContent = 'card news';
+                modalTag.className = 'px-2.5 py-1 text-[9px] font-black tracking-widest text-brand-dark border border-brand-border uppercase bg-[#e4e2dd]';
+            }
+
+            modalImg.src = imgSrc;
+            modalTitle.textContent = title;
+            modalDesc.textContent = description;
+
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                modal.classList.add('opacity-100');
+                modal.firstElementChild.classList.remove('scale-95');
+                modal.firstElementChild.classList.add('scale-100');
+            }, 50);
+        }
+
+        function closeMediaModal() {
+            const modal = document.getElementById('media-modal');
+            modal.classList.remove('opacity-100');
+            modal.classList.add('opacity-0');
+            modal.firstElementChild.classList.remove('scale-100');
+            modal.firstElementChild.classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 250);
+        }
+
+        function copyToClipboard(text, typeName) {
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+            
+            try {
+                const successful = document.execCommand('copy');
+                if (successful) {
+                    showToast(`${typeName}이(가) 클립보드에 안전하게 복사되었습니다.`);
+                } else {
+                    showToast('복사에 실패했습니다. 수동으로 드래그해 복사하세요.');
+                }
+            } catch (err) {
+                showToast('복사 동작이 실패하였습니다.');
+            }
+            document.body.removeChild(textarea);
+        }
+
+        // Displaying clean subtle Toast notifications
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toast-message');
+            
+            toastMsg.textContent = message;
+            toast.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
+            toast.classList.add('opacity-100', 'translate-y-0');
+            
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
+                toast.classList.remove('opacity-100', 'translate-y-0');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
